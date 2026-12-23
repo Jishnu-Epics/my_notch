@@ -1,0 +1,5 @@
+.DS_Store
+*.app
+log.txt
+activity.txt
+build-errors.txt
