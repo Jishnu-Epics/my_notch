@@ -64,6 +64,3 @@ Your tasks, notes and voice stay on your Mac. MyNotch connects to the internet o
 - Song details, music controls and the lock screen view use private parts of macOS. A macOS update could break them.
 - Voice typing uses your Mac's language if it works offline, otherwise English.
 
-## Uninstall
-
-Quit MyNotch from its menu bar icon, then delete `~/Applications/MyNotch.app`. Spoken client notes are kept in `~/MyNotch Notes`.
